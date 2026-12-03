@@ -1,0 +1,49 @@
+{
+  "name": "vscode-square-windows",
+  "displayName": "Square Windows",
+  "description": "Arrange VS Code editor groups in a 2×2 grid and enlarge the active group.",
+  "version": "0.1.0",
+  "publisher": "archiemcstew-droid",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:squareWindows.arrangeGrid",
+    "onCommand:squareWindows.maximizeGroup",
+    "onCommand:squareWindows.restoreGrid",
+    "onCommand:squareWindows.toggleMaximize"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "squareWindows.arrangeGrid",
+        "title": "Square Windows: Arrange Editor Groups in 2×2 Grid"
+      },
+      {
+        "command": "squareWindows.maximizeGroup",
+        "title": "Square Windows: Enlarge Active Editor Group"
+      },
+      {
+        "command": "squareWindows.restoreGrid",
+        "title": "Square Windows: Restore Editor Group Sizes"
+      },
+      {
+        "command": "squareWindows.toggleMaximize",
+        "title": "Square Windows: Toggle Active Group Size"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "squareWindows.toggleMaximize",
+        "key": "ctrl+alt+enter",
+        "mac": "cmd+alt+enter",
+        "when": "editorTextFocus"
+      }
+    ]
+  }
+}
